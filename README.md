@@ -1,8 +1,5 @@
 # D110 Studio
 
-> [!WARNING]
-> **SLOP** — mostly AI-generated code. It works on my phone and my printer; use at your own risk.
-
 Local-first Flutter label editor for the **AiYin/Fichero-protocol ORICO D110** thermal printer (classic Bluetooth SPP, 96-dot head). Text, QR codes, images, freehand drawing, tiled sticker stacks, camera media calibration, battery monitor, local templates. No accounts or telemetry.
 
 - **Tested hardware:** ORICO / Temu-style D110 (firmware `V1.0.4`, USB `09c5:0200`). **NIIMBOT-protocol D110 is not supported.**
